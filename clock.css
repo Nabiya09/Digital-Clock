@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+.hero{
+    height: 100vh;
+    min-height: 100vh;
+    display: flex;
+    background:linear-gradient(50deg,
+    red,blue,red,blue,red,blue);
+    color:whitesmoke;
+    position: relative;
+}
+    .container{
+    width: 200px;
+    height: 10%;
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+
+
+     }
+     .clock{
+        width: 200%;
+        height: 150%;
+        
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size:xx-large;
+        backdrop-filter:blur(40px);
+     }
+   
+     .container::before{
+        content: "";
+        width: 150px;
+        height: 150px;
+        background: blue;
+        border-radius: 50px;
+        position: absolute;
+        left: -100px;
+        top: -100px;
+        z-index:-1;
+     }
+
+     .container::after{
+        content: "";
+        width: 150px;
+        height: 150px;
+        background:red;
+        border-radius: 500px;
+        position: absolute;
+        right: -200px;
+        bottom: -100px;
+        z-index:-1;
+     }
+
+     .clock span{
+        font-size: 50px;
+        width: 100px;
+        display: inline-block;
+        text-align: center;
+        position: relative;
+     }
+
+     .clock span::after{
+        
+        font-size: 10px;
+        position: absolute;
+        bottom: -5px;
+        left: 50%;
+        transform: translate(-50%);
+     }
+
+     #hrs::after{
+      content:"HOURS" ;
+     }
+     #min::after{
+      content:"MINUTES" ;
+     }
+
+     #sec::after{
+      content:"SECONDS" ;
+     }
+
+   
+
